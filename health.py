@@ -1,2 +1,2 @@
 def answer():
-    return {"status": "UP"}
+    return dict(status="UP")
